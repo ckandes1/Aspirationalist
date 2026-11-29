@@ -309,7 +309,7 @@ After completing any work that modifies files:
 4. For a PR left open for Keith, provide a ready-to-paste **Suggested merge description** summarizing the complete current pull request, preferably as concise bullets.
 5. If the agent updates an existing deferred pull request, refresh the suggested merge title and description so they describe the entire pull request, not only the newest commit.
 
-Use these exact headings in the user-facing handoff:
+For a deferred PR, use these exact headings in the user-facing handoff:
 
 ```text
 Suggested merge title
@@ -326,6 +326,6 @@ The title must be prefixed with the agent that made the changes: `[claude]`, `[c
 Terminology:
 
 - An agent usually makes one or more **commits** on a branch.
-- A **pull request** groups the branch changes for Keith to review.
+- A **pull request** groups branch changes for an explicit risk-based merge decision.
 - An agent may merge a low-risk, verified pull request under the hybrid policy. Keith reviews and merges deferred pull requests.
 - Depending on the selected GitHub merge method, the final fields may be labeled a merge commit title and description or a squash commit title and description. The suggested merge title and description should be suitable for either.
