@@ -16,15 +16,13 @@ Individually, you matter. Collectively, we can solve anything.
 
 ## Philosophy and Platform
 
-**Aspirationalism** is an evolving philosophy: we can build a better future, and we share responsibility for doing so. It connects optimism and action with questions of human potential, productive contribution, better systems of work, and stewardship.
+**Aspirationalism** is the broader, evolving philosophy: humanity can build a better future and has a responsibility to do so. It includes unlocking underused human potential, improving systems of work, and enabling meaningful contribution.
 
-**Aspirationalist** is the brand and broader body of work through which those ideas are developed and put into practice. Research, content, projects, resources, possible products, and community are related initiatives. Each can create value on its own and support the others.
-
-The public platform is still being developed. The current repository also functions as the working lab and durable record for this broader effort.
+**Aspirationalist** is one expression of that philosophy: a brand, body of work, and prospective platform for advancing it. Research, content, projects, resources, possible products, and community are related initiatives that can support each other. The repository is currently the working home for those efforts.
 
 ## Purpose
 
-Help people make meaningful contributions to a better future by sharing ideas, research, projects, resources, and tools. One important area is unlocking underused human potential through better ways of working and helping people do work they care about.
+Help people move from concern about the future to useful action through ideas, research, projects, resources, and tools.
 
 ## Audience
 
@@ -48,7 +46,7 @@ These are the entry points. They earn trust through usefulness.
 
 ## Larger Destination
 
-The deeper destination is a body of work about optimism, builders, technology, learning, agency, first-principles thinking, long-term execution, survival, stewardship, and meaningful contribution. It includes how people and institutions can realize more of humanity’s underused capacity through better work systems.
+The deeper destination is a broader body of work about optimism, builders, technology, learning, agency, first-principles thinking, long-term execution, survival, stewardship, human potential, better work, and meaningful contribution.
 
 ## Platform Direction
 
