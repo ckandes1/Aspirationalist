@@ -270,7 +270,7 @@ Planner agents clarify requirements, identify open decisions, and draft product,
 4. Create a branch for any repository change.
 5. Make the smallest useful change.
 6. Update docs when the change affects product direction, architecture, content model, workflow, or user-facing behavior.
-7. Open a pull request with the required decision brief.
+7. Open a pull request. Include the required decision brief for substantive changes.
 8. Apply the hybrid merge policy below to that PR.
 
 ## Hybrid Pull Request Merge Policy
@@ -303,11 +303,11 @@ Do not silently promote working material into canon. Preserve Keith's final auth
 
 After completing any work that modifies files:
 
-1. Tell Keith which branch and pull request contain the changes.
+1. Tell Keith which branch and pull request contain the changes, and whether the PR was merged or deferred.
 2. Summarize what changed and what was reviewed or still needs review.
-3. Provide a ready-to-paste **Suggested merge title** for the final merge or squash commit. Keep it under 72 characters, use imperative tense, and prefix it with the agent name in square brackets.
-4. Provide a ready-to-paste **Suggested merge description** summarizing the complete current pull request, preferably as concise bullets.
-5. If the agent updates an existing pull request, refresh the suggested merge title and description so they describe the entire pull request, not only the newest commit.
+3. For a PR left open for Keith, provide a ready-to-paste **Suggested merge title** for the final merge or squash commit. Keep it under 72 characters, use imperative tense, and prefix it with the agent name in square brackets.
+4. For a PR left open for Keith, provide a ready-to-paste **Suggested merge description** summarizing the complete current pull request, preferably as concise bullets.
+5. If the agent updates an existing deferred pull request, refresh the suggested merge title and description so they describe the entire pull request, not only the newest commit.
 
 Use these exact headings in the user-facing handoff:
 
