@@ -18,7 +18,7 @@ AI tools such as Claude, Codex, Cursor, Gemini, or future coding agents should w
 2. Define the task and identify its source-of-truth documents and approval scope.
 3. Create or update relevant product/build documents using existing conventions.
 4. Make proposed changes on a branch.
-5. Open a pull request with the **Decision brief** required by `AGENTS.md`: action, material change, evidence, risks, recommendation and exact approval boundary.
+5. Open a pull request. For substantive changes, include the **Decision brief** required by `AGENTS.md`: action, material change, evidence, risks, recommendation and exact approval boundary.
 6. Classify the risk. Request a distinct AI review for high-impact strategy, canonical research, major dependency, or security/privacy changes where feasible; disclose any review limitations.
 7. Review preview deployments when the change affects deployed software, and attach relevant observed checks.
 8. Apply the hybrid PR merge policy in `AGENTS.md` to each PR independently. An agent may merge a verified low-risk PR. Keith reviews and merges deferred PRs, including material strategic, canonical, or security decisions. A raw-source capture PR only archives material; it does not approve its claims.
