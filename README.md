@@ -1,27 +1,13 @@
 # Aspirationalist
 
-Aspirationalist is a growing body of work, brand, and future platform focused on helping people contribute to a better future.
+**Aspirationalism** is the broader, evolving philosophy of humanity’s ability and responsibility to build a better future. That includes unlocking underused human potential, improving systems of work, and helping people contribute through work they care about.
 
-## The idea behind it
+**Aspirationalist** is one expression of that philosophy: the brand, body of work, and prospective platform that advances Aspirationalism through research, projects, content, resources, possible products, and community. These are separate, overlapping initiatives that can support one another.
 
-**Aspirationalism** is an evolving philosophy built on optimism, responsibility, and action. Humanity has the capacity to make the future better, and we can take responsibility for building it. That includes unlocking underused human potential, improving systems of work, and helping more people do productive work they care about.
+This repository is the working home for that broader effort. The public platform and community are still in development, and the philosophy will continue to evolve.
 
-**Aspirationalist** is where those ideas are explored, tested, shared, and eventually turned into things people can use.
+**Vision:** The future will be great if we make it great.
 
-## What belongs here
+**Mission:** Increase humanity’s momentum toward a better future.
 
-- **Research and ideas:** inquiry into technology, AI, the future, institutions, work, contribution, and human progress.
-- **Projects:** practical efforts to test ideas and develop useful outcomes.
-- **Content and resources:** essays, guides, frameworks, and artifacts that help people learn and act.
-- **Products and tools:** potential software, methods, and other products developed from validated needs.
-- **Community:** opportunities for people to connect, learn, and contribute together.
-
-These efforts may overlap and reinforce one another. Content can support community, community can generate new ideas, and research can inform both.
-
-## Current state
-
-This repository is the working source of truth for the Aspirationalist body of work, including source material, research, project decisions, product plans, and operating guidance. The public website, community, and future product concepts are at different stages of discovery and development. The philosophy itself remains open to revision.
-
-The established vision is **“The future will be great if we make it great.”** The mission is to **increase humanity’s momentum toward a better future.**
-
-Start with [the site vision](docs/product/SITE_VISION.md), [content strategy](docs/product/CONTENT_STRATEGY.md), and [agent instructions](AGENTS.md).
+See the [site vision](docs/product/SITE_VISION.md), [content strategy](docs/product/CONTENT_STRATEGY.md), and [agent instructions](AGENTS.md).
