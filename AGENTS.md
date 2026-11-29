@@ -264,13 +264,24 @@ Planner agents clarify requirements, identify open decisions, and draft product,
 
 ## Default Workflow
 
-1. Start from a documented task, issue, or clear request.
-2. Review `AGENTS.md` and relevant `/docs` files.
-3. Create a branch for any repository change.
-4. Make the smallest useful change.
-5. Update docs when the change affects product direction, architecture, content model, workflow, or user-facing behavior.
-6. Open a pull request for review.
-7. Merge only after review.
+1. On first repository access in a conversation, check open pull requests. If one overlaps the requested work, flag it to Keith and pause before editing or opening a competing PR.
+2. Start from a documented task, issue, or clear request.
+3. Review `AGENTS.md` and relevant `/docs` files.
+4. Create a branch for any repository change.
+5. Make the smallest useful change.
+6. Update docs when the change affects product direction, architecture, content model, workflow, or user-facing behavior.
+7. Open a pull request with the required decision brief.
+8. Apply the hybrid merge policy below to that PR.
+
+## Hybrid Pull Request Merge Policy
+
+Evaluate each PR independently. Review the full diff, applicable checks, and likely downstream effects before deciding.
+
+- **Auto-merge** when the change is clearly understood, low-risk, reversible, and all applicable checks pass. There must be sufficient evidence that merging has no material downstream impact.
+- **Defer** when checks fail, impact is uncertain, or the change affects significant functionality, data, security/privacy, integrations, dependencies, architecture, strategic direction, or canonical approvals. Leave the PR open for Keith or another AI agent to review before Keith merges.
+- **When in doubt, defer.** Never treat the absence of an obvious issue as proof of safety.
+- Briefly record why each PR was merged or deferred in the PR or handoff.
+- Respect branch protections, required approvals, and Keith-owned decisions. Do not bypass them.
 
 ## Decision-Oriented AI Review
 
@@ -280,20 +291,20 @@ For every substantive pull request, start the PR description with a short **Deci
 - **What changed and why:** Summarize the material change in 1–3 points.
 - **Evidence and confidence:** Link to the files, sources, comparisons, or observed checks; distinguish verified evidence from inference.
 - **Risks and open questions:** State material limitations and affected dependencies.
-- **Recommendation and approval boundary:** State exactly what the human approval or merge would authorize, and what it would leave unresolved.
+- **Recommendation and approval boundary:** State what merging would authorize, what it leaves unresolved, and whether the PR qualifies for autonomous merge under the hybrid policy.
 - **Review assurance:** Name any real independent AI reviewer and summarize findings. Otherwise state that independent review is pending or was not needed, without implying it occurred.
 
 Use links for depth. Keep the brief concise and visible before detailed implementation notes. A PR that merely captures raw source must expressly say that merging preserves the material without endorsing its claims.
 
 **Risk-based independent review:** Request a distinct AI reviewer, when feasible, before high-impact changes such as promoting foundational research or fictional world rules to canon, making strategic methodology changes, materially affecting downstream dependencies, or changing security/privacy constraints. Include dissent and unresolved findings in the decision brief. For minor source capture, formatting, or routine maintenance, self-review may suffice. If independent review cannot be obtained, disclose that limitation and leave any heightened approval decision with Keith.
 
-Do not silently promote working material into canon. Keep existing project charter ownership, branch/PR review and final human decision gates.
+Do not silently promote working material into canon. Preserve Keith's final authority over project charters, strategic decisions, and canonical approvals. Use the hybrid policy for routine PR merges.
 ## Change Summary Expectations
 
 After completing any work that modifies files:
 
 1. Tell Keith which branch and pull request contain the changes.
-2. Summarize what changed and what he should review.
+2. Summarize what changed and what was reviewed or still needs review.
 3. Provide a ready-to-paste **Suggested merge title** for the final merge or squash commit. Keep it under 72 characters, use imperative tense, and prefix it with the agent name in square brackets.
 4. Provide a ready-to-paste **Suggested merge description** summarizing the complete current pull request, preferably as concise bullets.
 5. If the agent updates an existing pull request, refresh the suggested merge title and description so they describe the entire pull request, not only the newest commit.
@@ -316,5 +327,5 @@ Terminology:
 
 - An agent usually makes one or more **commits** on a branch.
 - A **pull request** groups the branch changes for Keith to review.
-- Keith then **merges the pull request** into `main`.
+- An agent may merge a low-risk, verified pull request under the hybrid policy. Keith reviews and merges deferred pull requests.
 - Depending on the selected GitHub merge method, the final fields may be labeled a merge commit title and description or a squash commit title and description. The suggested merge title and description should be suitable for either.
