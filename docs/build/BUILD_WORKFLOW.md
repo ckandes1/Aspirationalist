@@ -14,14 +14,15 @@ AI tools such as Claude, Codex, Cursor, Gemini, or future coding agents should w
 
 ## Default Workflow
 
-1. Define the task and identify its source-of-truth documents and approval scope.
-2. Create or update relevant product/build documents using existing conventions.
-3. Make proposed changes on a branch.
-4. Open a pull request with the **Decision brief** required by `AGENTS.md`: action, material change, evidence, risks, recommendation and exact approval boundary.
-5. Classify the risk. Request a distinct AI review for high-impact strategy, canonical research, major dependency, or security/privacy changes where feasible; disclose any review limitations.
-6. Review preview deployments when the change affects deployed software, and attach relevant observed checks.
-7. Keith reviews and merges only when the stated scope is acceptable. A raw-source capture PR archives source material; it does not approve its underlying claims.
-8. Record durable decisions, changelog changes and session state where required.
+1. On first access in a conversation, check open pull requests. Flag any that overlap the requested work and pause before editing or creating competing work.
+2. Define the task and identify its source-of-truth documents and approval scope.
+3. Create or update relevant product/build documents using existing conventions.
+4. Make proposed changes on a branch.
+5. Open a pull request. For substantive changes, include the **Decision brief** required by `AGENTS.md`: action, material change, evidence, risks, recommendation and exact approval boundary.
+6. Classify the risk. Request a distinct AI review for high-impact strategy, canonical research, major dependency, or security/privacy changes where feasible; disclose any review limitations.
+7. Review preview deployments when the change affects deployed software, and attach relevant observed checks.
+8. Apply the hybrid PR merge policy in `AGENTS.md` to each PR independently. An agent may merge a verified low-risk PR. Keith reviews and merges deferred PRs, including material strategic, canonical, or security decisions. A raw-source capture PR only archives material; it does not approve its claims.
+9. Record durable decisions, changelog changes and session state where required.
 
 ## Why this is lightweight
 
