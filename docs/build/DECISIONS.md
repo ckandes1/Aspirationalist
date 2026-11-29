@@ -1,5 +1,21 @@
 # Decisions
 
+### 2026-11-29: Use a hybrid PR merge rule and first-access preflight
+
+Decision:
+Agents check for relevant open PRs when first accessing the repository in a conversation and pause before creating overlapping work. They assess each new PR individually and may autonomously merge clearly understood, low-risk, reversible changes with passing applicable checks. Uncertain or material changes stay open for Keith's review and merge.
+
+Rationale:
+Routine repository maintenance should move without creating an unnecessary manual merge queue. Risk-based judgment keeps significant product, strategic, security, and canonical approvals under Keith's control.
+
+Consequences:
+- Branches and PRs remain required for repository changes.
+- Every PR receives an explicit merge-or-defer judgment and a brief reason.
+- Agents preserve existing branch protections and approval requirements.
+- Keith retains final authority over substantive project and canonical decisions.
+
+---
+
 ### 2026-11-14: Organize the Aspirationalist ecosystem into four connected layers
 
 Decision:
