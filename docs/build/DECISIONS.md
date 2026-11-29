@@ -3,7 +3,7 @@
 ### 2026-11-29: Clarify Aspirationalist as the umbrella body of work
 
 Decision:
-Use **Aspirationalism** for the evolving philosophy of optimistic responsibility and active contribution to a better future. Use **Aspirationalist** for the brand, body of work, and prospective platform that develops and applies these ideas. Research, projects, content, resources, possible products, and community are distinct but overlapping initiatives. Community remains one component.
+Use **Aspirationalism** for the guiding, evolving philosophy of optimistic responsibility and active contribution to a better future. Use **Aspirationalist** for the umbrella brand, body of work, and prospective platform that develops and applies these ideas. Aspirationalism guides the direction; Aspirationalist organizes the efforts, consistent with the November 14 ecosystem taxonomy. Research, projects, content, resources, possible products, and community are distinct but overlapping initiatives. Community remains one component.
 
 Rationale:
 The repository's earlier media/community/software framing made most of its existing research, project work, and operating material appear outside its purpose. Keith clarified that underused human potential, productivity, better systems of work, and people doing meaningful work are important themes within the broader vision.
