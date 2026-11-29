@@ -4,7 +4,7 @@
 
 Keith clarified the relationship between the evolving Aspirationalism philosophy and the Aspirationalist brand, body of work, and future platform. The repository's previous emphasis on community and media made most existing project and research material seem outside its purpose. Community, content, research, and products are distinct efforts that can support each other.
 
-Proposed updates to README, agent purpose, site vision, PRD, content strategy, and decision history. This maintains the existing files and the November 14 ecosystem taxonomy. Potential marketplace work still needs its own Idea Murder Machine Gate Zero and Gate One assessment.
+Proposed updates to README, agent purpose, site vision, PRD, and decision history. This maintains the existing files and the November 14 ecosystem taxonomy. Potential marketplace work still needs its own Idea Murder Machine Gate Zero and Gate One assessment.
 
 Next: Review the revised scope and consider it for merge. Then make a quick pass over the personal one-page vision in Drive, followed by the marketplace idea gates.
 
