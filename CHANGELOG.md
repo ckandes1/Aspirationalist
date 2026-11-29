@@ -9,6 +9,7 @@ See `docs/standards/changelog.md` for maintenance rules.
 ## Unreleased
 
 ### Changed
+- Clarified Aspirationalism as the evolving philosophy and Aspirationalist as the broader body of work and future platform, giving research, projects, content, possible products, and community a coherent shared scope.
 - Adopted per-PR hybrid merging and an open-PR preflight. Agents may merge verified low-risk changes, while uncertain or consequential changes remain for Keith's review.
 
 ### Added
