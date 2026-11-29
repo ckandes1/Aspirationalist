@@ -4,9 +4,9 @@
 
 This repo is the source of truth for Aspirationalist.
 
-Aspirationalism is the broader, evolving philosophy of humanity’s ability and responsibility to build a better future. It includes realizing underused human potential and improving systems of work so more people can make meaningful contributions.
+Aspirationalism is the guiding, evolving philosophy of humanity’s ability and responsibility to build a better future. It includes realizing underused human potential and improving systems of work so more people can make meaningful contributions.
 
-Aspirationalist is one expression of that philosophy: a brand, body of work, and prospective platform for advancing Aspirationalism through research, projects, content, resources, possible products, and community. These are related initiatives that can reinforce one another. This repository is currently their working home.
+Aspirationalist is the umbrella brand, body of work, and prospective platform that advances Aspirationalism through research, projects, content, resources, possible products, and community. These are related initiatives that can reinforce one another. This repository is currently their working home.
 
 Agents working in this repo should preserve the product strategy, documentation, and decision history while helping build the platform.
 
