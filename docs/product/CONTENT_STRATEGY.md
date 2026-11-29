@@ -4,10 +4,6 @@
 
 Define how Aspirationalist turns practical expertise, personal learning, and future-oriented ideas into a coherent body of work.
 
-## Relationship to Aspirationalist
-
-Content is one initiative within Aspirationalist’s broader body of work. It can deliver useful value independently and also support research, projects, potential products, and future community efforts. Other initiatives may generate ideas and evidence for content.
-
 ## Core Content Strategy
 
 Aspirationalist uses practical content as the entry point and a broader optimistic builder worldview as the destination.
