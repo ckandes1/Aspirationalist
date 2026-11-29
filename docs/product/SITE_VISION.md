@@ -16,9 +16,9 @@ Individually, you matter. Collectively, we can solve anything.
 
 ## Philosophy and Platform
 
-**Aspirationalism** is the broader, evolving philosophy: humanity can build a better future and has a responsibility to do so. It includes unlocking underused human potential, improving systems of work, and enabling meaningful contribution.
+**Aspirationalism** is the guiding, evolving philosophy: humanity can build a better future and has a responsibility to do so. It includes unlocking underused human potential, improving systems of work, and enabling meaningful contribution.
 
-**Aspirationalist** is one expression of that philosophy: a brand, body of work, and prospective platform for advancing it. Research, content, projects, resources, possible products, and community are related initiatives that can support each other. The repository is currently the working home for those efforts.
+**Aspirationalist** is the umbrella brand, body of work, and prospective platform that advances this philosophy. Research, content, projects, resources, possible products, and community are related initiatives that can support each other. The repository is currently the working home for those efforts.
 
 ## Purpose
 
