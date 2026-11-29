@@ -1,5 +1,15 @@
 # Aspirationalist Handoff
 
+## Session Handoff — 2026-11-29: Hybrid pull request merging
+
+Keith authorized a repository-wide hybrid PR merge rule. On first access, agents check open PRs and pause for overlapping work. Each PR is assessed independently: merge only when low-risk and verified; otherwise leave it for Keith or another agent to review, with Keith making the deferred merge decision.
+
+Updated shared instructions, build workflow, decision history, active memory and changelog. Significant strategic and canonical decision gates remain under Keith's control.
+
+Next: Apply the policy to each subsequent PR, including reporting why it was merged or deferred.
+
+---
+
 ## Session Handoff — 2026-11-14: Aspirationalist ecosystem taxonomy
 
 Keith agreed to use **Aspirationalist** as the umbrella, with four interconnected layers: **Aspirationalism** (philosophy), **Futures Model** (revisable research-informed civilizational possibilities), **Fictional Universe** (setting and stories), and **Published Experiences** (independent stories, essays and other media). Research on hunger, poverty, AI and automation feeds the model and philosophy and may produce independent outputs. Feedback can move between layers.
