@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Aspirationalist is a media, community, and software platform exploring technology, AI, builders, careers, progress, and stewardship.
+Aspirationalist is an evolving body of work and future platform grounded in Aspirationalism, the developing philosophy of optimism, responsibility, and active contribution to a better future. The website will make research, content, resources, and projects accessible, with possible community and product initiatives developing alongside it.
 
 ## Current phase
 

@@ -14,9 +14,15 @@ Increase humanity’s momentum toward a better future.
 ### Belief
 Individually, you matter. Collectively, we can solve anything.
 
+## Philosophy and Platform
+
+**Aspirationalism** is the guiding, evolving philosophy: humanity can build a better future and has a responsibility to do so. It includes unlocking underused human potential, improving systems of work, and enabling meaningful contribution.
+
+**Aspirationalist** is the umbrella brand, body of work, and prospective platform that advances this philosophy. Research, content, projects, resources, possible products, and community are related initiatives that can support each other. The repository is currently the working home for those efforts.
+
 ## Purpose
 
-Aspirationalist is a platform for sharing ideas, resources, tools, and projects that help optimistic people move from passive concern about the future to active creation.
+Help people move from concern about the future to useful action through ideas, research, projects, resources, and tools.
 
 ## Audience
 
@@ -40,7 +46,7 @@ These are the entry points. They earn trust through usefulness.
 
 ## Larger Destination
 
-The deeper destination is a broader body of work about optimism, builders, technology, learning, agency, first-principles thinking, long-term execution, survival, stewardship, and meaningful contribution.
+The deeper destination is a broader body of work about optimism, builders, technology, learning, agency, first-principles thinking, long-term execution, survival, stewardship, human potential, better work, and meaningful contribution.
 
 ## Platform Direction
 

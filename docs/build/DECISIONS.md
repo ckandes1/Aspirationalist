@@ -1,5 +1,21 @@
 # Decisions
 
+### 2026-11-29: Clarify Aspirationalist as the umbrella body of work
+
+Decision:
+Use **Aspirationalism** for the guiding, evolving philosophy of optimistic responsibility and active contribution to a better future. Use **Aspirationalist** for the umbrella brand, body of work, and prospective platform that develops and applies these ideas. Aspirationalism guides the direction; Aspirationalist organizes the efforts, consistent with the November 14 ecosystem taxonomy. Research, projects, content, resources, possible products, and community are distinct but overlapping initiatives. Community remains one component.
+
+Rationale:
+The repository's earlier media/community/software framing made most of its existing research, project work, and operating material appear outside its purpose. Keith clarified that underused human potential, productivity, better systems of work, and people doing meaningful work are important themes within the broader vision.
+
+Consequences:
+- Update README, agent purpose, site vision, and PRD to state the broader scope clearly.
+- Keep existing projects and file structure. The repo continues to serve as a working lab and source of truth.
+- Preserve the existing four-layer Aspirationalist ecosystem taxonomy. This framing addresses the organizational umbrella without deciding future public entry points.
+- Public community, marketplace concepts, product launches, brand renames, and specific philosophy claims remain subject to their own validation and decisions.
+
+---
+
 ### 2026-11-29: Use a hybrid PR merge rule and first-access preflight
 
 Decision:
