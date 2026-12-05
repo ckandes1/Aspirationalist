@@ -1,5 +1,13 @@
 # Aspirationalist Handoff
 
+## Session Handoff — 2026-12-05: Finance book introduction
+
+Reviewed the finance book storyboard, research and substantial portions of the December 4 transcript. Keith clarified the desired reading experience: a compelling conversation with a wise person at a bar, while retaining a natural hook, promise and roadmap. Repeated drafts lost established objectives and voice when optimizing individual requests. The [editorial brief](../topics/personal-finances/ebook-introduction-editorial-brief.md) preserves the strongest working opening, rejected approaches, terminology correction, stewardship refinements and revision protocol. It refers to the existing writing skill instead of duplicating its general rules.
+
+Next: use the brief, storyboard and writing skill to finish the introduction, especially the ending. No introduction or new canonical argument has been approved.
+
+---
+
 ## Session Handoff — 2026-11-29: Aspirationalist scope clarification
 
 Keith clarified the relationship between the evolving Aspirationalism philosophy and the Aspirationalist brand, body of work, and future platform. The repository's previous emphasis on community and media made most existing project and research material seem outside its purpose. Community, content, research, and products are distinct efforts that can support each other.
