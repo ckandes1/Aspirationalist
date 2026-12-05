@@ -6,6 +6,8 @@ Active working context. Kept under 275 lines. When it exceeds that, completed it
 
 ## Active Work
 
+- **Personal finances topic / The Finances of Fulfillment (working):** Five-rung book storyboard and source material are in `docs/topics/personal-finances/`. The December 5 introduction editorial brief captures the desired reading experience, working opening, feedback and next action. This is topic-level working content; no formal project charter or canonical approval is implied. Next: finish the introduction using the brief and writing skill.
+
 - **Aspirationalist ecosystem / AI-Abundance Futures (proposed):** Agreed starting taxonomy: Aspirationalist umbrella → Aspirationalism philosophy → revisable futures model → fictional universe → published experiences, with research informing multiple layers and feedback moving between them. Decision rationale: `docs/build/DECISIONS.md`. Futures handoff: `docs/topics/aspirationalism/raw/2026-11-14-ai-abundance-futures-project-handoff.md`; lab-practices audit: `docs/topics/ai-agents/raw/2026-11-14-ai-agent-lab-practices-audit.md`. PR decision briefs and risk-based critique are merged operating policy. Next: source inventory and bounded Stage 0 architecture options. No new charter or world canon yet.
 - The MQ Package remains the canonical Gartner MQ project at `docs/projects/mq-package/`.
 - The consolidated source document is merged at `docs/projects/mq-package/source/2026-mq-season-notes.md`.

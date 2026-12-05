@@ -2,6 +2,8 @@
 
 Status: draft for Keith's review. This is the canonical anchor for Aspirationalist personal finances. Source: the Dec 4, 2026 conversation; the full framework lives on the Financial Thresholds page.
 
+For introduction revisions, use the [December 5 editorial brief](ebook-introduction-editorial-brief.md), which captures the desired reading experience, working opening, and accumulated feedback. The general writing rules remain in the writing skill.
+
 ## The question the book answers (SETTLED Dec 4, 2026 — wording still flexible)
 
 Working title: **The Finances of Fulfillment.**

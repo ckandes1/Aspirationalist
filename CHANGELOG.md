@@ -13,6 +13,7 @@ See `docs/standards/changelog.md` for maintenance rules.
 - Adopted per-PR hybrid merging and an open-PR preflight. Agents may merge verified low-risk changes, while uncertain or consequential changes remain for Keith's review.
 
 ### Added
+- Captured the finance book's desired reading experience, introduction feedback, and working editorial handoff, so future revisions preserve the book's objectives and use the existing writing skill.
 - Recorded the agreed Aspirationalist ecosystem taxonomy: philosophy, futures model, fictional universe, and published experiences, with research informing multiple layers and the public-entry strategy remaining open.
 - Adopted decision-oriented PR briefs and risk-based independent AI review as the preferred interface between detailed agent contributions and human approvals, based on an audit of published lab guidance and the existing repository workflow.
 - Captured the proposed AI-Abundance Futures program as unreviewed source material and cross-session handoff, preserving its objectives and open decisions without creating a project or changing canonical guidance.
