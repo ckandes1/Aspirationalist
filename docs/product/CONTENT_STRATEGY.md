@@ -105,6 +105,7 @@ Examples:
 - Building as a Non-Coder
 - Career Switching
 - Aspirationalism
+- [Public Benefit Pledge](../topics/public-benefit-pledge/README.md) (working content pillar)
 - Personal Field Notes
 
 ## Transparency Principle
