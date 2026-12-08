@@ -13,6 +13,7 @@ See `docs/standards/changelog.md` for maintenance rules.
 - Adopted per-PR hybrid merging and an open-PR preflight. Agents may merge verified low-risk changes, while uncertain or consequential changes remain for Keith's review.
 
 ### Added
+- Added a Public Benefit Pledge topic hub preserving two Keith-edited letters and a supporting-document outline as working drafts for a proposed philanthropy content pillar and low-cost publishing test.
 - Captured the finance book's desired reading experience, introduction feedback, and working editorial handoff, so future revisions preserve the book's objectives and use the existing writing skill.
 - Recorded the agreed Aspirationalist ecosystem taxonomy: philosophy, futures model, fictional universe, and published experiences, with research informing multiple layers and the public-entry strategy remaining open.
 - Adopted decision-oriented PR briefs and risk-based independent AI review as the preferred interface between detailed agent contributions and human approvals, based on an audit of published lab guidance and the existing repository workflow.
