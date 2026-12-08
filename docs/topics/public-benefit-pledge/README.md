@@ -14,6 +14,6 @@ The goal is to maximize philanthropy and reduce division over extreme wealth. Tw
 
 December 8, 2026: both letters have been developed and are ready for preservation as drafts. No canonical framework, legal vehicle, petition, website launch or actual financial commitment is established by these files. The wealth figures, claims and links require pre-publication verification as described in the outline.
 
-Next: assess the lightweight publishing experiment through Idea Murder Machine Gate One. Use the existing domain, a minimal Aspirationalist landing/About presence and Substack as distribution and subscription infrastructure. Keep the content test small; further document development is not a launch prerequisite. The repository remains the durable home for the source drafts.
+Next: complete IMM Gate One, then choose AI coding apps and build a minimal `aspirationalist.com` site linked to Substack for posts and subscriptions, using Lenny's Newsletter and related sites as references. Finalize and publish the letters before the longer document. Link to a draft pledge documentation page and prioritize sharing. See the [publish-first notes](raw/2026-12-08-document-outline.md#publish-first-develop-the-pledge-as-interest-grows). The repository remains the durable home for the source drafts.
 
 If the work becomes a sustained project after validation, consider a project charter under `docs/projects/public-benefit-pledge/` with Keith's hypothesis and kill criteria. No new formal project is created here.

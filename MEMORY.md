@@ -6,7 +6,7 @@ Active working context. Kept under 275 lines. When it exceeds that, completed it
 
 ## Active Work
 
-- **Public Benefit Pledge (topic-level drafts):** Two Keith-edited letters and the shared supporting-document outline are preserved in `docs/topics/public-benefit-pledge/`. Proposed pledge separates personal assets from permanent public-benefit capital, with broad investment freedom; no legal vehicle or canonical model approved. Next: IMM Gate One for a minimal publishing test using the existing domain and Substack. This is a candidate publishing activity, not an additional approved active project or priority.
+- **Public Benefit Pledge (topic-level drafts):** Two Keith-edited letters and the shared supporting-document outline are preserved in `docs/topics/public-benefit-pledge/`. Proposed pledge separates personal assets from permanent public-benefit capital, with broad investment freedom; no legal vehicle or canonical model approved. Next: IMM Gate One, then choose AI coding apps and build the minimal `aspirationalist.com` site linked to Substack. Publish the letters before the full document; see the topic outline for the draft documentation page and traction-dependent development. This is a candidate publishing activity, not an additional approved active project or priority.
 
 - **Personal finances topic / The Finances of Fulfillment (working):** Five-rung book storyboard and source material are in `docs/topics/personal-finances/`. The December 5 introduction editorial brief captures the desired reading experience, working opening, feedback and next action. This is topic-level working content; no formal project charter or canonical approval is implied. Next: finish the introduction using the brief and writing skill.
 

@@ -4,7 +4,7 @@
 
 Keith developed and edited two letters for the Public Benefit Pledge and requested their preservation as a distinct Aspirationalist content pillar. The [topic hub](../topics/public-benefit-pledge/README.md) links both drafts and the [supporting outline](../topics/public-benefit-pledge/raw/2026-12-08-document-outline.md). Keep the two reader perspectives distinct; the shared document develops the financial mechanism, existing philanthropic precedents, broader understanding of philanthropy, and the Giving Pledge alternative-recognition question. No legal structure or publication approval is implied. The outline records the remaining source and claim checks.
 
-Next: run the proposed low-cost publication experiment through IMM Gate One. The letters are the initial content; avoid delaying the test for the longer document or full website build. The existing domain, basic About information, subscription/support and sharing paths are the minimal proposed setup.
+Next: run the proposed low-cost publication experiment through IMM Gate One. Keith clarified that the letters should be finalized and published first; a public draft documentation page can explain the status and encourage sharing while the full document develops. After Gate One, select AI coding apps and build the minimum `aspirationalist.com` site connected to Substack, inspired by Lenny's Newsletter and related sites but simpler. If traction warrants, invite voluntary expert help and explore a low-cost organization/legal documentation path. See the supporting outline for the publish-first notes.
 
 ---
 

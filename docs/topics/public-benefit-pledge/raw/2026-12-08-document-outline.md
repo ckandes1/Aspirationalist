@@ -59,6 +59,23 @@
 - Publish and test the two letters first through a minimal Aspirationalist domain/site and Substack, with a basic About page and working support/signup and sharing links. Keep the full document in development unless evidence justifies more work.
 - The publishing experiment is tracked separately in Idea Murder Machine, pending Gate One review. Do not imply the pledge has been established or that petition signers have made financial commitments.
 
+## Publish first, develop the pledge as interest grows
+
+Keith's December 8 follow-up: finalize and publish the two letters before writing the full supporting document. The primary action is to get the letters shared, so people can discover the proposal and register support.
+
+- Host a simple Aspirationalist website at `aspirationalist.com`, with Substack linked for newsletter subscriptions and posts. Include a basic About the Aspirationalist Project page.
+- After IMM Gate One, choose the AI coding apps and build the smallest useful site. Use Lenny's Newsletter and its related websites as design and publishing references, then simplify further. Tool selection and the precise implementation are open; review the references at that point.
+- Both letters can link to a "More about the pledge" or "Pledge documentation" page. Publish a short, explicitly labeled draft/status page at launch rather than waiting for the complete supporting document. A note in the letters is optional.
+- On the draft page, explain that the letters are the initial proposal, that sharing them is the most useful action right now, and that the detailed documentation will be developed as the idea earns traction. Keep subscription and explicit support distinct.
+- If traction warrants it, invite interested people, including lawyers and other qualified experts, to help develop the financial/legal documentation and consider establishing an organization. Seek voluntary contributions of expertise and aim for low or no cost; feasibility, availability of pro bono help and actual formation or operating costs remain unverified.
+- Keep the initial launch lightweight. No legal entity, finalized governing documents or full supporting paper is necessary for the initial content test. Do not solicit or accept actual wealth commitments until a credible legal mechanism exists.
+
+Illustrative draft-page copy for later review:
+
+> The Public Benefit Pledge is a proposal in development. Right now, the most useful thing you can do is share the two letters. As interest grows, we'll develop the detailed documentation and invite people with the expertise to help make the pledge a reality.
+
+The supporting outline is the current development map. The [IMM publishing proposal](https://github.com/ckandes1/Idea-Murder-Machine/blob/main/public-benefit-pledge.md) tracks Gate One and the execution test.
+
 ## Evidence and pre-publication review
 
 Preserve the two letters as written, including Keith's latest edits. These are working drafts. Before publishing:
