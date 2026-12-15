@@ -1,5 +1,9 @@
 # Aspirationalist Handoff
 
+## December 14, 2026 · Keith’s personal portrait
+
+[Working notes](../topics/aspirationalism/raw/2026-12-14-keith-portrait.md) preserve the 36 descriptions, the six suggested for discussion and the stories behind them. Resume by looking for someone Keith would recognize as sharing the outlook despite very different habits. No change to the working definition or marketplace criteria.
+
 ## Session Handoff: 2026-12-08, Public Benefit Pledge
 
 Keith developed and edited two letters for the Public Benefit Pledge and requested their preservation as a distinct Aspirationalist content pillar. The [topic hub](../topics/public-benefit-pledge/README.md) links both drafts and the [supporting outline](../topics/public-benefit-pledge/raw/2026-12-08-document-outline.md). Keep the two reader perspectives distinct; the shared document develops the financial mechanism, existing philanthropic precedents, broader understanding of philanthropy, and the Giving Pledge alternative-recognition question. No legal structure or publication approval is implied. The outline records the remaining source and claim checks.
