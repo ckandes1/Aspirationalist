@@ -2,7 +2,7 @@
 
 ## December 14, 2026 · Four working principles
 
-Keith agreed to preserve [four candidates and the trait map](../topics/aspirationalism/raw/2026-12-14-four-working-principles.md). Twelve traits have no direct fit. The counterexamples were generated and assessed by the same assistant. Next, compare the two managers in the note, then explore stories and real people's reactions. Keep wording provisional and the original portrait intact.
+Keith agreed to preserve [four candidates and the trait map](../topics/aspirationalism/raw/2026-12-14-four-working-principles.md). Twelve traits have no direct fit. The counterexamples were generated and assessed by the same assistant. Keith valued the first teacher even without an established shared interest in AI. The note now records both teachers and why the 12 unmatched traits remain tentative. Explore what people recognize in their own experiences. Keith set aside the earlier boundary questions. Keep wording provisional and the original portrait intact.
 
 ## December 14, 2026 · Keith’s personal portrait
 
