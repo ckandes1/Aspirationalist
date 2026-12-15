@@ -35,6 +35,8 @@ This topic should collect thinking about:
 
 ### Working notes
 
+[Four working principles](raw/2026-12-14-four-working-principles.md) records the proposed beliefs, the counterexamples and a map of all 36 traits. Whether the four are sufficient remains open.
+
 [Keith’s personal portrait](raw/2026-12-14-keith-portrait.md) collects 36 self-descriptions and six stories. Which beliefs people share remains open.
 
 ## Content maturity
