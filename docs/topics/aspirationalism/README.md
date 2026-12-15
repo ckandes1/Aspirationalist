@@ -33,6 +33,10 @@ This topic should collect thinking about:
 - how systems of work can either enable or constrain human potential; and
 - what future artifacts, frameworks, manifestos, or tools should emerge from the project.
 
+### Working notes
+
+[Keith’s personal portrait](raw/2026-12-14-keith-portrait.md) collects 36 self-descriptions and six stories. Which beliefs people share remains open.
+
 ## Content maturity
 
 `raw → frameworks → assets`
