@@ -75,9 +75,25 @@ The original numbers link this analysis to the portrait. A connection identifies
 | 35 | Collective capability | Optimism + Responsibility | Confidence in what we can do together helps explain why we might accept a shared obligation. |
 | 36 | Knowledge sharing | Human potential | Sharing knowledge can give someone else a chance to learn and contribute. |
 
-## Where to test next
+## What about the 12 unmatched traits?
 
-The strongest unresolved case is a leader who invests heavily in people while deciding their futures for them. Compare two managers who train beginners equally well. One lets people choose which skills to pursue and decline a placement. The other assigns each person a permanent role without appeal. If only the first fits, investigate whether choice is already implicit in “opportunity” before adding another principle.
+Twelve traits had no direct fit (#9, #11–16, #18, #22, #26–28). Many describe how Keith thinks. Others describe what interests him or how he feels after doing useful work. We wondered whether intellectual compatibility helps explain the feeling of finding “my people.”
+
+Consider two teachers. Both believe humanity can build a better future, feel responsible for helping, keep developing their skills and devote themselves to helping children discover what they can do. With the second teacher, Keith also spends three hours exploring what AI could mean for education, work and civilization.
+
+The assistant predicted that Keith would feel much closer to the second teacher. Keith replied, “Idk person A is totally awesome too.”
+
+Keith recognized something he valued in the first teacher without knowing whether they share his intellectual interests. He never ranked the two teachers. The example tells us little about what either teacher would recognize in herself.
+
+Keep the 12 as possible ways people experience or express the four principles. Some may simply be personal preferences. There’s no basis here for making them prerequisites or treating a shared interest in technology as a measure of kinship.
+
+A useful next question for a teacher might be “When did a student need something you hadn’t yet learned how to do?” Listen for what motivated them before introducing the principles.
+
+## Earlier questions set aside
+
+Keith saw little value in pursuing the questions about agency, self-determination, intensity of ambition, scope of duty, probability of progress and action. Preserve the earlier suggestions below for context. Revisit them if real examples give us a reason.
+
+One hypothetical case involved a leader who invests heavily in people while deciding their futures for them. Compare two managers who train beginners equally well. One lets people choose which skills to pursue and decline a placement. The other assigns each person a permanent role without appeal. If only the first fits, investigate whether choice is already implicit in “opportunity” before adding another principle.
 
 Also ask about someone who wants to contribute but doubts their own ability to make a difference. That case separates agency (#19) from responsibility. Keep the examples open to disagreement and record why people draw the line where they do.
 
