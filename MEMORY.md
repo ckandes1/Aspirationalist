@@ -6,7 +6,7 @@ Active working context. Kept under 275 lines. When it exceeds that, completed it
 
 ## Active Work
 
-- [Keith’s personal portrait](docs/topics/aspirationalism/raw/2026-12-14-keith-portrait.md) preserves 36 traits and six examples. Shared beliefs remain open. Possibility thinking is optional.
+- [Four working principles](docs/topics/aspirationalism/raw/2026-12-14-four-working-principles.md) map the 36 traits in [Keith’s portrait](docs/topics/aspirationalism/raw/2026-12-14-keith-portrait.md) to optimism, responsibility, personal ambition and human potential. Test whether opportunity includes freedom to choose. Shared identity remains open.
 
 - **Public Benefit Pledge (topic-level drafts):** Two Keith-edited letters and the shared supporting-document outline are preserved in `docs/topics/public-benefit-pledge/`. Proposed pledge separates personal assets from permanent public-benefit capital, with broad investment freedom; no legal vehicle or canonical model approved. Next: IMM Gate One, then choose AI coding apps and build the minimal `aspirationalist.com` site linked to Substack. Publish the letters before the full document; see the topic outline for the draft documentation page and traction-dependent development. This is a candidate publishing activity, not an additional approved active project or priority.
 

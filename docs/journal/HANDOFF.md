@@ -1,5 +1,9 @@
 # Aspirationalist Handoff
 
+## December 14, 2026 · Four working principles
+
+Keith agreed to preserve [four candidates and the trait map](../topics/aspirationalism/raw/2026-12-14-four-working-principles.md). Twelve traits have no direct fit. The counterexamples were generated and assessed by the same assistant. Next, compare the two managers in the note, then explore stories and real people's reactions. Keep wording provisional and the original portrait intact.
+
 ## December 14, 2026 · Keith’s personal portrait
 
 [Working notes](../topics/aspirationalism/raw/2026-12-14-keith-portrait.md) preserve the 36 descriptions, the six suggested for discussion and the stories behind them. Resume by looking for someone Keith would recognize as sharing the outlook despite very different habits. No change to the working definition or marketplace criteria.
