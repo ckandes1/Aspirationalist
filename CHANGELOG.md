@@ -9,7 +9,7 @@ See `docs/standards/changelog.md` for maintenance rules.
 ## Unreleased
 
 ### Changed
-- Clarified how people can find collaborators and contribute through attention, talent and capital. Added a first reader exercise for people who want to try a small project.
+- Clarified how people can find collaborators and contribute through attention, talent and capital. Prioritized essays and email subscription to find collaborators. Kept the exercise and marketplace for later exploration.
 - Clarified Aspirationalism as the evolving philosophy and Aspirationalist as the broader body of work and future platform, giving research, projects, content, possible products, and community a coherent shared scope.
 - Adopted per-PR hybrid merging and an open-PR preflight. Agents may merge verified low-risk changes, while uncertain or consequential changes remain for Keith's review.
 
