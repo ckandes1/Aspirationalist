@@ -1,5 +1,19 @@
 # Decisions
 
+### 2026-12-22: Start the educational trust before writing about it
+
+Keith has an independent reason to do the estate planning now. A real implementation will expose costs, tradeoffs and constraints a hypothetical essay would miss. Ask about future use and changing providers before signing anything. Maintain the freedom to build a service with other professionals, even if the first firm serves only the household. The commercial model needs its own evidence in IMM.
+
+The [reader paths](../product/AUDIENCE.md#what-readers-can-do) connect a shared publishing effort to three possible actions. A marketplace pilot, a personal trust and a proposal for substantial wealth have different participants, readiness and tests. This supersedes treating both capital ideas as deferred.
+
+### 2026-12-22: Start with connected essays
+
+Keith wants to meet people he might build with. Related essays let readers explore a shared interest and reply without committing to a project. Use ongoing relationships to judge whether this work deserves the time.
+
+### 2026-12-22: Let visitors start with a problem or a search for peers
+
+A career assessment can leave a person who likes their job with little to do next. Use [attention, talent and capital](../product/SITE_VISION.md#purpose) to suggest ways to contribute. Keep the economic questions open so readers can recognize common ground before they choose labels.
+
 ### 2026-11-29: Clarify Aspirationalist as the umbrella body of work
 
 Decision:

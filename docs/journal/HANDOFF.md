@@ -1,5 +1,11 @@
 # Aspirationalist Handoff
 
+## December 22, 2026 · Finding direction and peers
+
+Keith wants to meet other Aspirationalists through [connected essays](../product/CONTENT_STRATEGY.md#first-publishing-experiment). The later decision to start the [educational trust](../projects/educational-trust/README.md) changes the next action. Use the prepared IMM request to arrange a planner conversation. Record the standalone offer and any restrictions on working with another provider. The trust essay waits for setup. The marketplace has a pilot on deck in IMM and the pledge remains a publishing proposal. No signup or service has launched through this work.
+
+The charter still needs Keith’s commercial hypothesis and stopping rule. Preserve the three-priority limit when reconciling older project records. The PR stays open for strategic review.
+
 ## December 14, 2026 · Four working principles
 
 Keith agreed to preserve [four candidates and the trait map](../topics/aspirationalism/raw/2026-12-14-four-working-principles.md). Twelve traits have no direct fit. The counterexamples were generated and assessed by the same assistant. Keith valued the first teacher even without an established shared interest in AI. The note now records both teachers and why the 12 unmatched traits remain tentative. Explore what people recognize in their own experiences. Keith set aside the earlier boundary questions. Keep wording provisional and the original portrait intact.

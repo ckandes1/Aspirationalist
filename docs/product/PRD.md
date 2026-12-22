@@ -6,7 +6,7 @@ Aspirationalist is an evolving body of work and future platform grounded in Aspi
 
 ## Current phase
 
-Product discovery.
+Product discovery. The [first publishing experiment](CONTENT_STRATEGY.md#first-publishing-experiment) has one entry page, connected essays, email signup and a way to reply. [Three possible actions](AUDIENCE.md#what-readers-can-do) can grow from that work. Track readiness separately so the site makes only offers it can deliver.
 
 ## MVP goal
 

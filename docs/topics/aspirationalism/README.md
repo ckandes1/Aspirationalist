@@ -1,6 +1,6 @@
 # Aspirationalism
 
-Aspirationalism is a methodology under development through the Aspirationalist Project.
+Aspirationalism is the evolving philosophy behind Aspirationalist.
 
 This topic is where Keith Andes defines, tests, improves, and eventually formalizes what Aspirationalism means.
 
@@ -11,6 +11,19 @@ Aspirationalism is the optimistic belief that humanity has the capacity and resp
 The working definition is intentionally unfinished. It should improve over time as the project clarifies the belief system, methodology, language, practices, and artifacts around it.
 
 ## Current shape
+
+### December 22 working notes
+
+Keith sees progress and prosperity as foundational. A business can improve people's lives through what it sells, the work it creates and what it reinvests. Wealth creation can be part of that progress. Ask how wealth was earned and what it makes possible.
+
+How does that conviction relate to the [four working principles](raw/2026-12-14-four-working-principles.md)? Does entrepreneurial spirit describe something people already do without naming it? Both questions remain open. Keep the four intact. Early material should invite people to recognize their own experience. Save debates about capitalism for readers who want to explore the economics.
+
+Two applications of capital allocation are at different stages.
+
+- **[Educational trust](../../projects/educational-trust/README.md).** Active. How could a family fund someone's growth and ability to contribute? This puts the fourth working principle, human potential, into practice.
+- **[Public Benefit Pledge](../public-benefit-pledge/README.md).** A working proposal for owners of extraordinary wealth. Could they keep capital productively invested while committing its benefits to the public over time?
+
+### Beliefs under discussion
 
 Loosely, Aspirationalism starts from these beliefs:
 
