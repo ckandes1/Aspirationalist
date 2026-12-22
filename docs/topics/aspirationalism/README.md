@@ -20,7 +20,7 @@ How does that conviction relate to the [four working principles](raw/2026-12-14-
 
 Two ideas for later exploration under capital allocation:
 
-- An education trust for households with some assets below the high-net-worth range. Who would benefit and what opportunity would it open up?
+- **Education trust.** Start with young people in the family and among close family friends who want to grow, learn and contribute. The aim is to give them opportunities to develop their abilities and put them to use. A university degree is one possible route. This puts the fourth working principle, human potential, into practice. The initial circle reflects who the founders want to help. How to assess requests, choose eligible expenses and manage the assets remains open.
 - A philanthropic approach to allocating substantial wealth. How could an owner use capital to create lasting public benefit through a business or project?
 
 Neither idea is an active program.
