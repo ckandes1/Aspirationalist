@@ -2,7 +2,7 @@
 
 ## December 22, 2026 · Finding direction and peers
 
-Keith had a career he liked and still wanted to meet people. Test the [first reader exercise](../topics/aspirationalism/assets/where-do-i-start.md) with someone in that position. Ask who they contacted and what happened next. Resume the two [capital ideas](../topics/aspirationalism/README.md#december-22-working-notes) separately.
+Keith wants to find other Aspirationalists. Next, map the questions connecting the essays in the [publishing experiment](../product/CONTENT_STRATEGY.md#first-publishing-experiment). The exercise, marketplace and capital ideas remain future possibilities.
 
 ## December 14, 2026 · Four working principles
 
