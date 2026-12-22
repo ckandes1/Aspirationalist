@@ -12,6 +12,16 @@ They want to create more than they consume.
 
 They want to develop themselves so they can have greater impact on the people and communities around them.
 
+## Where readers start
+
+Keith’s starting point for choosing essays is to picture himself at different stages of learning. What question would he have recognized then? What would have helped him take a step?
+
+- “How do I get a chance to learn when everyone wants experience?”
+- “I like my work. Where are the people I want to build with?”
+- “What could I make possible for someone else with the money I’ve saved?”
+
+These questions can overlap at any age. Start with a situation the reader recognizes, even if they’ve never heard of Aspirationalism. Use attention, talent and capital to connect related essays. Test the questions with readers whose experiences differ from Keith’s.
+
 ## Common Traits
 
 - Optimistic about the future
