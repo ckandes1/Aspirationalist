@@ -2,7 +2,9 @@
 
 ## December 22, 2026 · Finding direction and peers
 
-Keith wants to find other Aspirationalists. Next, map the questions connecting the essays in the [publishing experiment](../product/CONTENT_STRATEGY.md#first-publishing-experiment). The exercise, marketplace and capital ideas remain future possibilities.
+Keith wants to meet other Aspirationalists through [connected essays](../product/CONTENT_STRATEGY.md#first-publishing-experiment). The later decision to start the [educational trust](../projects/educational-trust/README.md) changes the next action. Use the prepared IMM request to arrange a planner conversation. Record the standalone offer and any restrictions on working with another provider. The trust essay waits for setup. The marketplace has a pilot on deck in IMM and the pledge remains a publishing proposal. No signup or service has launched through this work.
+
+The charter still needs Keith’s commercial hypothesis and stopping rule. Preserve the three-priority limit when reconciling older project records. The PR stays open for strategic review.
 
 ## December 14, 2026 · Four working principles
 

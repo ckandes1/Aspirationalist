@@ -1,6 +1,6 @@
 # Aspirationalism
 
-Aspirationalism is a methodology under development through the Aspirationalist Project.
+Aspirationalism is the evolving philosophy behind Aspirationalist.
 
 This topic is where Keith Andes defines, tests, improves, and eventually formalizes what Aspirationalism means.
 
@@ -18,13 +18,12 @@ Keith sees progress and prosperity as foundational. A business can improve peopl
 
 How does that conviction relate to the [four working principles](raw/2026-12-14-four-working-principles.md)? Does entrepreneurial spirit describe something people already do without naming it? Both questions remain open. Keep the four intact. Early material should invite people to recognize their own experience. Save debates about capitalism for readers who want to explore the economics.
 
-Two ideas for later exploration under capital allocation:
+Two applications of capital allocation are at different stages.
 
-- **Education trust.** Start with young people in the family and among close family friends who want to grow, learn and contribute. The aim is to give them opportunities to develop their abilities and put them to use. A university degree is one possible route. This puts the fourth working principle, human potential, into practice. The initial circle reflects who the founders want to help. How to assess requests, choose eligible expenses and manage the assets remains open.
-- A philanthropic approach to allocating substantial wealth. How could an owner use capital to create lasting public benefit through a business or project?
+- **[Educational trust](../../projects/educational-trust/README.md).** Active. How could a family fund someone's growth and ability to contribute? This puts the fourth working principle, human potential, into practice.
+- **[Public Benefit Pledge](../public-benefit-pledge/README.md).** A working proposal for owners of extraordinary wealth. Could they keep capital productively invested while committing its benefits to the public over time?
 
-Neither idea is an active program.
-
+### Beliefs under discussion
 
 Loosely, Aspirationalism starts from these beliefs:
 

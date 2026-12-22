@@ -6,7 +6,9 @@ Active working context. Kept under 275 lines. When it exceeds that, completed it
 
 ## Active Work
 
-- [Publishing experiment](docs/product/CONTENT_STRATEGY.md#first-publishing-experiment) tracks relationships formed through essays. The marketplace and exercise remain future ideas.
+- [Educational trust](docs/projects/educational-trust/README.md) is active. First, request a standalone personal engagement and check whether future work can move between firms. Keep partner evaluation in IMM. Hold the essay until setup.
+
+- [Publishing experiment](docs/product/CONTENT_STRATEGY.md#first-publishing-experiment) tracks relationships formed through essays. [Reader paths](docs/product/AUDIENCE.md#what-readers-can-do) distinguish the marketplace pilot on deck, trust setup and pledge drafts.
 
 - [December 22 working notes](docs/topics/aspirationalism/README.md#december-22-working-notes) preserve the open economic questions. [Site vision](docs/product/SITE_VISION.md#purpose) covers attention, talent and capital.
 
@@ -39,10 +41,13 @@ Active working context. Kept under 275 lines. When it exceeds that, completed it
 
 ## Recent Decisions
 
+- **2026-12-22 Educational trust.** Start personal setup and assess future portability together. See [decision rationale](docs/build/DECISIONS.md).
+
 - **2026-11-29 Aspirationalist scope:** Aspirationalism is the evolving philosophy; Aspirationalist is the umbrella body of work and future platform. Research, content, community, and products are overlapping initiatives. See `docs/build/DECISIONS.md`.
 - **2026-11-29 hybrid PR merge rule:** On first access, check for overlapping open PRs. Agents may merge verified low-risk PRs; uncertain or material changes wait for Keith. See `AGENTS.md` and `docs/build/DECISIONS.md`.
-- **Aspirationalist ecosystem taxonomy (2026-11-14):** One umbrella with philosophy, futures model, fictional universe and published experiences; the dominant public entry point is open for Stage 0.
 ## Open Questions
+
+- Which commercial assumption and stopping rule will Keith choose for the educational trust? Which existing efforts still occupy weekly priority slots? The list of project records exceeds three, so confirm the active set before adding further work.
 
 - AI-Abundance Futures: Should this become a distinct project under `docs/projects/`, and what active hypothesis and kill criteria should Keith select for Stage 0?
 - Aspirationalist publishing strategy: Should fiction become the primary public entry point or one of several?

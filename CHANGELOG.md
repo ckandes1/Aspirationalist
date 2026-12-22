@@ -8,8 +8,11 @@ See `docs/standards/changelog.md` for maintenance rules.
 
 ## Unreleased
 
+### Added
+- Started the [educational trust project](docs/projects/educational-trust/README.md) so real setup and provider terms can inform any future essay or service.
+
 ### Changed
-- Clarified how people can find collaborators and contribute through attention, talent and capital. Prioritized essays and email subscription to find collaborators. Kept the exercise and marketplace for later exploration.
+- Connected essays and email replies to three ways readers might contribute, with ongoing relationships as the first measure of progress.
 - Clarified Aspirationalism as the evolving philosophy and Aspirationalist as the broader body of work and future platform, giving research, projects, content, possible products, and community a coherent shared scope.
 - Adopted per-PR hybrid merging and an open-PR preflight. Agents may merge verified low-risk changes, while uncertain or consequential changes remain for Keith's review.
 

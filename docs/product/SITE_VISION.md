@@ -34,8 +34,7 @@ Begin with [essays and email subscription](CONTENT_STRATEGY.md#first-publishing-
 
 Start with a real experience. Let people recognize a shared interest before asking them to name a belief. Offer a small way to contribute, a specific person to approach and a reason to reconnect. A visitor should be able to keep their job and skip a career assessment. Test whether they learned something about the problem or their role and whether a second conversation happened.
 
-
-Help people move from concern about the future to useful action through ideas, research, projects, resources, and tools.
+A reader can also arrive through excitement about a breakthrough and the desire to help make the next one happen. The [reader paths](AUDIENCE.md#what-readers-can-do) show where that interest could lead.
 
 ## Audience
 
@@ -54,8 +53,9 @@ Most people will initially discover Aspirationalist through practical content an
 - AI Agents
 - Building as a Non-Coder
 - Career Switching
+- Finding collaborators and funding opportunities to learn
 
-These are the entry points. They earn trust through usefulness.
+A useful answer gives people a reason to explore further.
 
 ## Larger Destination
 
