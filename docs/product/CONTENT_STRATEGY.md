@@ -4,6 +4,22 @@
 
 Define how Aspirationalist turns practical expertise, personal learning, and future-oriented ideas into a coherent body of work.
 
+## First publishing experiment
+
+Keith’s goal is to find other Aspirationalists and develop five to ten ongoing relationships with people he might build something with. Readers get a way to explore their own questions and recognize people who share them.
+
+Start with a central page called “What is Aspirationalism?” Link it to essays that stand on their own. End each with the question that makes a related essay worth reading. Invite readers to subscribe by email. Send each essay when it’s ready, with no fixed schedule.
+
+Test whether three categories with four or five linked essays each give readers enough depth to follow an idea across several pieces. The 12–15 essay range is a hypothesis. Choose categories around reader questions.
+
+Track the share of readers who open a second and third essay, subscriptions, distinct people who start substantive conversations and those who reconnect. Count a relationship toward the goal when both people want to keep talking or explore working together.
+
+## Future ideas
+
+- [One-page exercise](../topics/aspirationalism/assets/where-do-i-start.md). Revisit if readers ask for a practical activity.
+- **Talent marketplace.** Match people early in their careers with experienced leaders for short, paid projects. Test whether a first assignment helps both sides decide to work together again.
+- **Capital allocation.** Explore the [education trust and high-net-worth philanthropy ideas](../topics/aspirationalism/README.md#december-22-working-notes) separately.
+
 ## Core Content Strategy
 
 Aspirationalist uses practical content as the entry point and a broader optimistic builder worldview as the destination.
