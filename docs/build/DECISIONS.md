@@ -1,5 +1,9 @@
 # Decisions
 
+### 2026-12-22: Let visitors start with a problem or a search for peers
+
+A career assessment can leave a person who likes their job with little to do next. Use [attention, talent and capital](../product/SITE_VISION.md#purpose) to suggest ways to contribute. Keep the economic questions open so readers can recognize common ground before they choose labels.
+
 ### 2026-11-29: Clarify Aspirationalist as the umbrella body of work
 
 Decision:
