@@ -1,6 +1,6 @@
 # Aspirationalist
 
-Aspirationalist helps people who want to build a better future find one another and decide where to put their attention, talent, and capital. Start with [two questions and a small experiment](docs/topics/aspirationalism/assets/where-do-i-start.md).
+Aspirationalist helps people who want to build a better future find one another and decide where to put their attention, talent, and capital. The [first publishing experiment](docs/product/CONTENT_STRATEGY.md#first-publishing-experiment) uses connected essays to help people find one another.
 
 **Aspirationalism** is the guiding, evolving philosophy of humanity’s ability and responsibility to build a better future. That includes unlocking underused human potential, improving systems of work, and helping people contribute through work they care about.
 
