@@ -1,5 +1,9 @@
 # Decisions
 
+### 2026-12-22: Start with connected essays
+
+Keith wants to meet people he might build with. Related essays let readers explore a shared interest and reply without committing to a project. Use ongoing relationships to judge whether this work deserves the time.
+
 ### 2026-12-22: Let visitors start with a problem or a search for peers
 
 A career assessment can leave a person who likes their job with little to do next. Use [attention, talent and capital](../product/SITE_VISION.md#purpose) to suggest ways to contribute. Keep the economic questions open so readers can recognize common ground before they choose labels.
