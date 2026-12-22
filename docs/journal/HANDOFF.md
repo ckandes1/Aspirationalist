@@ -1,5 +1,9 @@
 # Aspirationalist Handoff
 
+## December 22, 2026 · Finding direction and peers
+
+Keith had a career he liked and still wanted to meet people. Test the [first reader exercise](../topics/aspirationalism/assets/where-do-i-start.md) with someone in that position. Ask who they contacted and what happened next. Resume the two [capital ideas](../topics/aspirationalism/README.md#december-22-working-notes) separately.
+
 ## December 14, 2026 · Four working principles
 
 Keith agreed to preserve [four candidates and the trait map](../topics/aspirationalism/raw/2026-12-14-four-working-principles.md). Twelve traits have no direct fit. The counterexamples were generated and assessed by the same assistant. Keith valued the first teacher even without an established shared interest in AI. The note now records both teachers and why the 12 unmatched traits remain tentative. Explore what people recognize in their own experiences. Keith set aside the earlier boundary questions. Keep wording provisional and the original portrait intact.
