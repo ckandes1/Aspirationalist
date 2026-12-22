@@ -1,3 +1,5 @@
+> Future idea. Draft exercise for later testing.
+
 # I like my job. Where are my people?
 
 You can be happy with the work you do and still wonder what else you could contribute. Maybe you keep coming back to the same problem. Maybe you’ve never met anyone who wants to spend a Saturday morning working on it with you.
