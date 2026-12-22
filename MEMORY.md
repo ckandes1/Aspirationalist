@@ -6,6 +6,8 @@ Active working context. Kept under 275 lines. When it exceeds that, completed it
 
 ## Active Work
 
+- [Publishing experiment](docs/product/CONTENT_STRATEGY.md#first-publishing-experiment) tracks relationships formed through essays. The marketplace and exercise remain future ideas.
+
 - [December 22 working notes](docs/topics/aspirationalism/README.md#december-22-working-notes) preserve the open economic questions. [Site vision](docs/product/SITE_VISION.md#purpose) covers attention, talent and capital.
 
 - [Four working principles](docs/topics/aspirationalism/raw/2026-12-14-four-working-principles.md) map the 36 traits in [Keith’s portrait](docs/topics/aspirationalism/raw/2026-12-14-keith-portrait.md) to optimism, responsibility, personal ambition and human potential. The two teachers example challenges the assumption that shared intellectual interests determine kinship. The 12 unmatched traits remain open for exploration.
