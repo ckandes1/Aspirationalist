@@ -12,6 +12,20 @@ The working definition is intentionally unfinished. It should improve over time 
 
 ## Current shape
 
+### December 22 working notes
+
+Keith sees progress and prosperity as foundational. A business can improve people's lives through what it sells, the work it creates and what it reinvests. Wealth creation can be part of that progress. Ask how wealth was earned and what it makes possible.
+
+How does that conviction relate to the [four working principles](raw/2026-12-14-four-working-principles.md)? Does entrepreneurial spirit describe something people already do without naming it? Both questions remain open. Keep the four intact. Early material should invite people to recognize their own experience. Save debates about capitalism for readers who want to explore the economics.
+
+Two ideas for later exploration under capital allocation:
+
+- An education trust for households with some assets below the high-net-worth range. Who would benefit and what opportunity would it open up?
+- A philanthropic approach to allocating substantial wealth. How could an owner use capital to create lasting public benefit through a business or project?
+
+Neither idea is an active program.
+
+
 Loosely, Aspirationalism starts from these beliefs:
 
 - The future can be better if people choose to make it better.
